@@ -1,0 +1,118 @@
+{
+  "schema": "prime.ai.cybersec.seal/1.0",
+  "issuer": "Yacine Benhamou — PRIME AI (EURL SIREN 990 020 893)",
+  "domain": "https://prime-ai.fr",
+  "sealed_at_utc": "2026-12-30T10:28:52Z",
+  "merkle_root_sha256": "dead93b9d4f20645ab917b85037be8cbc5f2a4580cfbaf4ee908e2597d478aba",
+  "artifact_count": 15,
+  "artifacts": [
+    {
+      "name": "ALTIVERSE_SCIENCE_FICTION_N01_COLLECTOR_2026-12-30.pdf",
+      "bytes": 2424967,
+      "sha256": "5d50ec5cb0f4205dd5c49031f65d4fe44aa317223834060bf815f44fc50709a8",
+      "aes256_locked": true,
+      "public_print_allowed": true
+    },
+    {
+      "name": "ALTIVERSE_SCIENCE_FICTION_N01_5LANGUES_FR_EN_DE_ES_IT_2026-12-30.pdf",
+      "bytes": 2126346,
+      "sha256": "670077ab6eb94b38130a4c1a3bf6ce49d4ed4537b81dd8cba9b95a837b1dc12d",
+      "aes256_locked": true,
+      "public_print_allowed": true
+    },
+    {
+      "name": "PRIME_CONNECT_MAGAZINE_N01_COLLECTOR_2026-12-30.pdf",
+      "bytes": 1935470,
+      "sha256": "a4000c2a67a76ca37ba2831a28312581d0fc3d371d0b4fb52d5852f2beeb78ce",
+      "aes256_locked": true,
+      "public_print_allowed": true
+    },
+    {
+      "name": "PRIME_AI_MAGAZINE_N01_SCIENCES_ET_SOUVERAINETE_2026-12-30.pdf",
+      "bytes": 2191569,
+      "sha256": "a4782ea21d0d850e75d558b2b356a82ac06a295e984cd82c61417cb0cf538c16",
+      "aes256_locked": true,
+      "public_print_allowed": true
+    },
+    {
+      "name": "PRIME_AI_QUID_DICTIONNAIRE_BIBLIOGRAPHIE_EXHAUSTIVE_2026-12-30.pdf",
+      "bytes": 1209102,
+      "sha256": "c5ecd4b5bb8ea519f538fd9a0ef437249a6743caccb1eb4e02c4db73599f5736",
+      "aes256_locked": true,
+      "public_print_allowed": true
+    },
+    {
+      "name": "ALTIVERSE_SCIENCE_FICTION_N01_EBOOK_GRATUIT_2026-12-30.epub",
+      "bytes": 4709451,
+      "sha256": "efc7b9f581c99be00c486197eb24d5669541b97acf4749a5069c767de19cf4f1",
+      "aes256_locked": false,
+      "public_print_allowed": null
+    },
+    {
+      "name": "ALTIVERSE_SCIENCE_FICTION_N01_EN_EBOOK_0EUR_2026-12-30.epub",
+      "bytes": 2014476,
+      "sha256": "311963997afe39c28b4e379375e1f98a9a33e2a9df362cabb74da4055920bc77",
+      "aes256_locked": false,
+      "public_print_allowed": null
+    },
+    {
+      "name": "ALTIVERSE_SCIENCE_FICTION_N01_DE_EBOOK_0EUR_2026-12-30.epub",
+      "bytes": 2014540,
+      "sha256": "88fb3119df86202b0db8baca8cfc38ad774b302e0ead97b144922fd1ca58a801",
+      "aes256_locked": false,
+      "public_print_allowed": null
+    },
+    {
+      "name": "ALTIVERSE_SCIENCE_FICTION_N01_ES_EBOOK_0EUR_2026-12-30.epub",
+      "bytes": 2014635,
+      "sha256": "8e8271caa35da92886c267583c642b857edc9fd672dd20d74d8c0488301cc591",
+      "aes256_locked": false,
+      "public_print_allowed": null
+    },
+    {
+      "name": "ALTIVERSE_SCIENCE_FICTION_N01_IT_EBOOK_0EUR_2026-12-30.epub",
+      "bytes": 2014558,
+      "sha256": "e9f16bed10aae6e23e498b6eb06c30d387dd7a6d0988b5793bcfb78f48615507",
+      "aes256_locked": false,
+      "public_print_allowed": null
+    },
+    {
+      "name": "PRIME_CONNECT_MAGAZINE_N01_EBOOK_GRATUIT_2026-12-30.epub",
+      "bytes": 3754506,
+      "sha256": "b832abb1b8345de0010d35652e2b0dc0c2616e7b2091a73fab053c354f5f6dbb",
+      "aes256_locked": false,
+      "public_print_allowed": null
+    },
+    {
+      "name": "PRIME_AI_QUID_DICTIONNAIRE_BIBLIOGRAPHIE_EXHAUSTIVE_2026-12-30.epub",
+      "bytes": 591232,
+      "sha256": "a2f9a46aa570de8e072aebe4f110e2707baa73f18f13c13c45db14e2b0f28edb",
+      "aes256_locked": false,
+      "public_print_allowed": null
+    },
+    {
+      "name": "ALTIVERSE_5LANGUES_AUTO_FR_EN_DE_ES_IT_2026-12-30.html",
+      "bytes": 30440,
+      "sha256": "601a0f561c800b5804d68910c0c0df8e0c9d973e543138cc7fb455b4269ef812",
+      "aes256_locked": false,
+      "public_print_allowed": null
+    },
+    {
+      "name": "PRIME_AI_COCKPIT_SALLE_ATTENTE_15MIN_2026-12-30.html",
+      "bytes": 15413,
+      "sha256": "ffe9bf983ab9b6ae2646c72c4e7ed797b13cd1781daa250cc87013f662c85dec",
+      "aes256_locked": false,
+      "public_print_allowed": null
+    },
+    {
+      "name": "PRIME_AI_Bibliographie_Souveraine_1190_Refs_2026-12-30.bib",
+      "bytes": 354188,
+      "sha256": "a0b5a0fc786987fc272d972781a0aa186d29bdae752dd527ed576abec0234082",
+      "aes256_locked": false,
+      "public_print_allowed": null
+    }
+  ],
+  "legal_note": "Self-issued cryptographic Ed25519 + Merkle SHA-256 provenance certificate; AES-256 PDF permission lock (print allowed, copy/modify restricted). External notary/INPI filing requires separate submission.",
+  "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA59o/lTrFB1x9kzYP7i54hWAA42QeBB+4+DFSR71Cyg4=\n-----END PUBLIC KEY-----\n",
+  "ed25519_signature_b64": "3+bgA4aRYXsAwVsVUGlJekJLt8XcC9g9mBceccVMegL0tvvm5VHGeIYUGshN/LpzQwG3KBAvCPcl1p6tp+mbDw=="
+}

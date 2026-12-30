@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PRIME AI — Cockpit Souverain &amp; Module Attente 15 Minutes</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-4 sm:p-6">
+  <main class="max-w-6xl mx-auto space-y-5 min-w-0">
+
+    <!-- Header -->
+    <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-2">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <p class="text-xs font-semibold tracking-wider uppercase text-[var(--accent)]">PRIME AI · COCKPIT SOUVERAIN &amp; PASSERELLE TRAIN / SALLE D'ATTENTE</p>
+          <h1 class="text-xl sm:text-2xl font-bold mt-1">Apprendre pendant les 15 Minutes d'Attente · Tous Vos Livrables en 1 Écran</h1>
+        </div>
+        <div class="flex flex-wrap gap-2 text-xs">
+          <span class="px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--content)] font-mono">15 min · 3 capsules</span>
+          <span class="px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--content)] font-mono">1 183 références</span>
+          <span class="px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--content)] font-mono">EPUB 0 EUR</span>
+        </div>
+      </div>
+      <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">
+        Par Yacine Benhamou · <a href="https://prime-ai.fr" class="underline">https://prime-ai.fr</a> · Édition vérifiée au 30 décembre 2026 (Audit Jury honnête 5,0 / 20 et validation humaine HITL affichés sans maquillage).
+      </p>
+    </header>
+
+    <!-- Tabs -->
+    <nav class="flex overflow-x-auto whitespace-nowrap gap-2 pb-1" role="tablist">
+      <button onclick="showSection('patience')" id="btn-patience" class="nav-btn px-3.5 py-2 rounded-lg text-xs font-semibold border border-[var(--border)] bg-[var(--primary)] text-[var(--primary-foreground)]">Salle d'Attente 15 Min (Patience &amp; Savoir)</button>
+      <button onclick="showSection('livrables')" id="btn-livrables" class="nav-btn px-3.5 py-2 rounded-lg text-xs font-semibold border border-[var(--border)] bg-[var(--content)]">Tous les Livrables &amp; EPUBs (11 Formats)</button>
+      <button onclick="showSection('mcp')" id="btn-mcp" class="nav-btn px-3.5 py-2 rounded-lg text-xs font-semibold border border-[var(--border)] bg-[var(--content)]">Fond de l'Iceberg (MCP Gateway &amp; LinkedIn HITL)</button>
+    </nav>
+
+    <!-- SECTION 1: 15-MIN WAITING ROOM / TRAIN LEARNING -->
+    <section id="sec-patience" class="space-y-4">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-4 border-b border-[var(--card-border)] pb-3">
+          <div>
+            <h2 class="text-base font-bold">Mode Calme « 15 Minutes en Salle d'Attente ou dans le Train »</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">Transformer l'attente d'une ordonnance ou d'un trajet en 3 découvertes vérifiées de 5 minutes.</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <span id="timerDisplay" class="font-mono text-lg font-bold px-3 py-1 rounded-lg border border-[var(--border)] bg-[var(--content)]">15:00</span>
+            <button onclick="toggleTimer()" id="timerBtn" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]">Démarrer</button>
+            <button onclick="resetTimer()" class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-[var(--border)] bg-[var(--content)]">Reset</button>
+          </div>
+        </div>
+
+        <div class="grid gap-3" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+          <article class="p-3.5 rounded-xl border border-[var(--card-border)] bg-[var(--content)] space-y-2 min-w-0">
+            <span class="text-[11px] font-bold uppercase text-[var(--accent)]">Minutes 00 → 05 · Biotech &amp; Vie</span>
+            <h3 class="text-sm font-bold">Comment 2 chercheuses ont transformé la biologie</h3>
+            <p class="text-xs text-[var(--muted-foreground)]">
+              En 1953, le Cliché 51 de Rosalind Franklin (1920–1958) prouve la double hélice de l'ADN (pas 3,4 nm). En 2012, les travaux publiés dans <i>Science</i> sur CRISPR-Cas9 montrent l'édition génétique guidée par ARN. En 2005, la modification de l'uridine en pseudouridine (<i>Immunity</i>) stabilise l'ARNm thérapeutique (0 personne vivante citée sans accord).
+            </p>
+          </article>
+
+          <article class="p-3.5 rounded-xl border border-[var(--card-border)] bg-[var(--content)] space-y-2 min-w-0">
+            <span class="text-[11px] font-bold uppercase text-[var(--accent)]">Minutes 05 → 10 · 5 Éléments &amp; Boîte Noire</span>
+            <h3 class="text-sm font-bold">Comprendre une IA souveraine sans jargon</h3>
+            <p class="text-xs text-[var(--muted-foreground)]">
+              Tout démarre au Point 0 (Feu = calcul local), s'ouvre avec le Vent (36 mondes possibles), se trie par l'Eau (Entonnoir GAIP qui bloque les données privées), s'ancre en Terre (SHA-256) et s'observe à la Lumière des 6 couleurs sans ouvrir les secrets personnels.
+            </p>
+          </article>
+
+          <article class="p-3.5 rounded-xl border border-[var(--card-border)] bg-[var(--content)] space-y-2 min-w-0">
+            <span class="text-[11px] font-bold uppercase text-[var(--accent)]">Minutes 10 → 15 · Mini-Quiz Mémoire</span>
+            <h3 id="qTitle" class="text-sm font-bold">Question 1 / 4 : Quelle note réelle le Jury indépendant a-t-il donnée à la Thèse N° 01 ?</h3>
+            <div id="qChoices" class="space-y-1.5 text-xs"></div>
+            <p id="qFeedback" class="text-xs font-medium"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: DELIVERABLES & FORMATS -->
+    <section id="sec-livrables" class="hidden space-y-4">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-base font-bold">Vos Livrables Vérifiés &amp; 11 Formats sur Disque</h2>
+          <input id="delivFilter" type="search" oninput="renderDeliverables()" placeholder="Filtrer (EPUB, Quid, PDF, Thèse...)" class="px-3 py-1.5 text-xs rounded-lg border border-[var(--border)] bg-[var(--background)] min-w-[210px]" />
+        </div>
+        <div id="delivGrid" class="grid gap-3" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: MCP GATEWAY ICEBERG & LINKEDIN HITL -->
+    <section id="sec-mcp" class="hidden space-y-4">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+        <h2 class="text-base font-bold">Le Fond de l'Iceberg : Votre Passerelle Unique <code>prime-mcp-gateway</code></h2>
+        <p class="text-xs text-[var(--muted-foreground)]">
+          Au lieu de piloter 40 outils à la main, le point d'entrée unique <b>prime-mcp-gateway</b> fédère 729 outils, 1 085 agents, 1 376 skills et 46 workflows via 7 actions unifiées (<i>servers, discover, describe, invoke, auto, emit, refresh</i>).
+        </p>
+        <div class="grid gap-3 text-xs" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+          <div class="p-3 rounded-lg border border-[var(--card-border)] bg-[var(--content)] space-y-1">
+            <div class="font-bold">État OAuth vérifié (13 / 56 connectés)</div>
+            <p class="text-[var(--muted-foreground)]">Actifs : GitHub, Netlify, Stripe, Vercel, HuggingFace, LinkedIn (session web isolée), Slack, OpenAI, Twitch, Supabase. Expirés (avec refresh) : Google, YouTube, GA4.</p>
+          </div>
+          <div class="p-3 rounded-lg border border-[var(--card-border)] bg-[var(--content)] space-y-1">
+            <div class="font-bold">Brouillon LinkedIn prêt — Garde HITL VAL-7B657793</div>
+            <p class="text-[var(--muted-foreground)]">Post et liens Google Drive publics validés à 0 fuite dans l'outil de validation locale. Aucune publication ni modification de profil envoyée sans votre accord humain explicite.</p>
+          </div>
+          <div class="p-3 rounded-lg border border-[var(--card-border)] bg-[var(--content)] space-y-1">
+            <div class="font-bold">Ce qu'il reste à bâtir pour 2027 (0 mensonge)</div>
+            <p class="text-[var(--muted-foreground)]">1) Chiffrement DP/SecAgg dans le maillage inter-agents ; 2) Câbler 32/32 usines (0/32 actives) + preuve Lyapunov ISS ; 3) Libérer le stockage Station B (5,34 Go) &amp; Stockage Réseau (Nœud D) ; 4) Corriger les 6 en-têtes HTTP sur prime-ai.fr.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    const QUIZ = [
+      {
+        q: "Question 1 / 4 : Quelle note réelle le Jury indépendant a-t-il attribuée à la Thèse N° 01 ?",
+        opts: ["5,0 / 20 (Refusé en l'état, 4 écarts ouverts)", "20 / 20 sans réserve", "15 / 20"],
+        ok: 0,
+        why: "Exact : la transparence PRIME AI publie la note sévère 5,0 / 20 pour corriger réellement le chiffrement et Kubernetes."
+      },
+      {
+        q: "Question 2 / 4 : Qui a isolé le polonium et le radium et forgé le mot radioactivité en 1898 ?",
+        opts: ["Marie Sklodowska-Curie", "Ada Lovelace", "Fei-Fei Li"],
+        ok: 0,
+        why: "Exact : Prix Nobel de physique (1903) puis Prix Nobel de chimie (1911)."
+      },
+      {
+        q: "Question 3 / 4 : Quel élément de PRIME AI correspond à l'entonnoir de filtrage GAIP ?",
+        opts: ["L'Eau (lave le bruit et protège le privé)", "Le Feu", "La Terre"],
+        ok: 0,
+        why: "Exact : Point 0 (Feu) -> Vent (Inception) -> Eau (Entonnoir GAIP) -> Terre (Preuves SHA-256) -> Lumière (6 couleurs)."
+      },
+      {
+        q: "Question 4 / 4 : Combien de modèles de diffusion sont chargés dans le moteur d'images local tant que le stockage réseau est hors-ligne ?",
+        opts: ["0 checkpoint chargé ([])", "50 modèles", "12 modèles"],
+        ok: 0,
+        why: "Exact : les modèles résident sur le stockage réseau (Nœud D) ; les 3 visuels neufs viennent de Nano Banana."
+      }
+    ];
+    let qIdx = 0;
+
+    function renderQuiz() {
+      const item = QUIZ[qIdx];
+      document.getElementById("qTitle").textContent = item.q;
+      document.getElementById("qFeedback").textContent = "";
+      document.getElementById("qChoices").innerHTML = item.opts.map((o, i) => `
+        <button onclick="answerQuiz(${i})" class="w-full text-left px-2.5 py-1.5 rounded border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)]">${o}</button>
+      `).join("");
+    }
+
+    function answerQuiz(i) {
+      const item = QUIZ[qIdx];
+      const fb = document.getElementById("qFeedback");
+      if (i === item.ok) {
+        fb.style.color = "var(--success)";
+        fb.textContent = item.why;
+        setTimeout(() => { qIdx = (qIdx + 1) % QUIZ.length; renderQuiz(); }, 2100);
+      } else {
+        fb.style.color = "var(--error)";
+        fb.textContent = "Pas tout à fait — relisez la capsule précédente !";
+      }
+    }
+
+    let secRemaining = 900;
+    let timerHandle = null;
+    function updateTimerText() {
+      const m = String(Math.floor(secRemaining / 60)).padStart(2, "0");
+      const s = String(secRemaining % 60).padStart(2, "0");
+      document.getElementById("timerDisplay").textContent = `${m}:${s}`;
+    }
+    function toggleTimer() {
+      if (timerHandle) {
+        clearInterval(timerHandle);
+        timerHandle = null;
+        document.getElementById("timerBtn").textContent = "Reprendre";
+      } else {
+        document.getElementById("timerBtn").textContent = "Pause";
+        timerHandle = setInterval(() => {
+          if (secRemaining > 0) { secRemaining--; updateTimerText(); }
+          else { clearInterval(timerHandle); timerHandle = null; }
+        }, 1000);
+      }
+    }
+    function resetTimer() {
+      if (timerHandle) { clearInterval(timerHandle); timerHandle = null; }
+      secRemaining = 900;
+      updateTimerText();
+      document.getElementById("timerBtn").textContent = "Démarrer";
+    }
+
+    const DELIVERABLES = [
+      { t: "PRIME Connect N° 01 Collector (PDF A3 Double-Page)", k: "Magazine Mode & Science · 16 p. (archive locale)", u: "https://prime-ai.fr" },
+      { t: "PRIME Connect N° 01 eBook (EPUB 3 Gratuit 0 EUR)", k: "Version Train & Téléphone (EPUB)", u: "https://prime-ai.fr" },
+      { t: "Le Quid, Dictionnaire A->Z & 1 183 Références (PDF 34 p.)", k: "Encyclopédie & Extraits Mot pour Mot", u: "https://prime-ai.fr" },
+      { t: "Le Quid & Dictionnaire (EPUB 3 Gratuit 0 EUR)", k: "Encyclopédie Nomade A->Z", u: "https://prime-ai.fr" },
+      { t: "Magazine Sciences & Souveraineté N° 01 (PDF 8 p.)", k: "Format A4 éditorial + 7 chercheuses", u: "https://prime-ai.fr" },
+      { t: "Thèse N° 01 — Tampon Jury Indépendant 5,0 / 20 (PDF 8 p.)", k: "Fédéré, K8s, CAPA transparentes", u: "https://prime-ai.fr" },
+      { t: "Livre N° 01 — Lumière, Épreuve & Intelligence (PDF 4 p.)", k: "Essai philosophique (0/19/39 EUR HITL)", u: "https://prime-ai.fr" },
+      { t: "Volume 0 — Multi-Agentic Intelligence (24 p., Google Drive)", k: "Accès public lecture seule vérifié", u: "https://drive.google.com/file/d/1JFe1U6sWkF86IH6E36vB5A4isSucHB60/view?usp=sharing" },
+      { t: "Dossier Série des 10 Volumes (Google Drive Public)", k: "104 p. · Vol 00 à IX + 1 129 liens uniques", u: "https://drive.google.com/drive/folders/1SctW2ciLadDnMrwzX0byzC88N54JxY2V" },
+      { t: "Bibliographie BibTeX + Coffre Local PDF (1 190 entrées)", k: "Compatible LaTeX / Zotero hors-ligne", u: "https://prime-ai.fr" }
+    ];
+
+    function renderDeliverables() {
+      const q = (document.getElementById("delivFilter").value || "").trim().toLowerCase();
+      const items = DELIVERABLES.filter(d => !q || (d.t + " " + d.k).toLowerCase().includes(q));
+      document.getElementById("delivGrid").innerHTML = items.map(d => `
+        <div class="p-3 rounded-lg border border-[var(--card-border)] bg-[var(--content)] space-y-1.5 min-w-0">
+          <div class="text-xs font-bold">${d.t}</div>
+          <div class="text-[11px] text-[var(--muted-foreground)]">${d.k}</div>
+          <a href="${d.u}" class="inline-block text-[11px] underline break-all text-[var(--primary)]">Ouvrir le fichier</a>
+        </div>
+      `).join("");
+    }
+
+    function showSection(name) {
+      ["patience", "livrables", "mcp"].forEach(s => {
+        document.getElementById("sec-" + s).classList.toggle("hidden", s !== name);
+        const btn = document.getElementById("btn-" + s);
+        btn.className = s === name
+          ? "nav-btn px-3.5 py-2 rounded-lg text-xs font-semibold border border-[var(--border)] bg-[var(--primary)] text-[var(--primary-foreground)]"
+          : "nav-btn px-3.5 py-2 rounded-lg text-xs font-semibold border border-[var(--border)] bg-[var(--content)]";
+      });
+    }
+
+    renderQuiz();
+    renderDeliverables();
+  </script>
+</body>
+</html>
